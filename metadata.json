@@ -1,0 +1,6 @@
+{
+  "name": "MSK Malligai Kadai",
+  "description": "Inventory and billing management system for MSK Malligai Kadai grocery store with automatic stock deduction and low-stock alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
